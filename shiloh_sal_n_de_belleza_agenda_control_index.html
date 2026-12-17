@@ -1,0 +1,19 @@
+<!-- ... existing code ... -->
+        const STORAGE_KEY = 'shiloh_salon_local_v4';
+        const CLOUD_COLLECTION_ROOT = 'shiloh_salon_v4';
+        const AUTHORIZED_RECOVERY_EMAILS = ['ortizglady18@gmail.com', 'osoriogarcia084@gmail.com'];
+
+        const firebaseConfig = (typeof __firebase_config !== 'undefined' && __firebase_config)
+            ? JSON.parse(__firebase_config)
+            : {
+                apiKey: "AIzaSyANA3ouNd0GY7wlGAG3zVvT7ywulS0dqh0",
+                authDomain: "shiloh-salon.firebaseapp.com",
+                projectId: "shiloh-salon",
+                storageBucket: "shiloh-salon.firebasestorage.app",
+                messagingSenderId: "731109273338",
+                appId: "1:731109273338:web:609cade651fab5a45b6343"
+            };
+        const appId = (typeof __app_id !== 'undefined' && __app_id) ? __app_id : 'shiloh-salon-app';
+
+        let db = null;
+<!-- ... existing code ... -->
